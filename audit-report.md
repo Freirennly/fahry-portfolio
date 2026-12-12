@@ -53,7 +53,7 @@
 
 - **Fonts**: Plus Jakarta Sans (primary), El Messiri (secondary if design-supportive)
 - **Color palette**: #0876ce and #062f55 based, with white/off-white
-- **Projects**: KALANATA, KINARYA, PKKMB FKIP UNS 2025
+- **Projects**: KALANATA, KINARYA, PKKMB FKIP UNS 2025, MOSYEN
 - **Remove**: KKN Logbook Automation from all public content
 - **Highlight**: Jabatan Wakil Menteri Riset dan Data BEM FKIP UNS as historical experience
 - **No new sections**: Don't add section/card/badge just because template-portfolio

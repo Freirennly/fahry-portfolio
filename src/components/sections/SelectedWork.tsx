@@ -147,6 +147,15 @@ const PROJECTS = [
     specs: ["Teaser", "Jingle", "Flashmob", "Logo Motion", "Dokumentasi"],
     href: "/work/pkkmb-fkip-uns-2025",
   },
+  {
+    num: "04",
+    name: "MOSYEN",
+    meta: "2026 · Frontend Developer · Praktik Industri",
+    discipline: "Web 3D · Motion Capture",
+    body: "Aplikasi web visualisasi motion capture berbasis sensor inersial (ESP32), dikerjakan tim lima orang saat Praktik Industri di Enuma Technology.",
+    specs: ["Next.js", "React Three Fiber", "Three.js", "ESP32", "Socket.IO"],
+    href: "/work/mosyen",
+  },
 ];
 
 export function SelectedWork() {
@@ -186,14 +195,15 @@ export function SelectedWork() {
               <span className="type-meta font-bold text-blue-bright">03</span>
               <span className="type-meta font-bold text-blue-bright">Karya Pilihan</span>
               <span className="h-3 w-px bg-white/25" />
-              <span className="type-meta text-white/60">Tiga proyek utama</span>
+              <span className="type-meta text-white/60">Empat proyek utama</span>
             </div>
 
             <h2 className="type-display text-[34px] leading-[0.94] text-white sm:text-[48px] lg:text-[64px]">
-              Tiga inisiatif, tiga bahasa visual yang berbeda.
+              Empat inisiatif, empat bahasa visual yang berbeda.
             </h2>
             <p className="mt-6 max-w-[52ch] text-base leading-relaxed text-white/60 sm:text-lg">
-              Infrastruktur agen AI, data spasial, dan produksi media kreatif. Masing-masing
+              Infrastruktur agen AI, data spasial, produksi media kreatif, dan visualisasi
+              motion capture. Masing-masing
               dibangun dari kumpulan batasan yang tidak sama.
             </p>
           </div>
@@ -217,7 +227,7 @@ export function SelectedWork() {
           ))}
         </div>
 
-        {/* ---- Three case-study entries: compact, image-led --------------- */}
+        {/* ---- Four case-study entries: compact, image-led --------------- */}
         <div className="mt-20 border-t border-white/15 md:mt-28">
           {PROJECTS.map((p) => (
             <motion.article

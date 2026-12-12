@@ -97,6 +97,34 @@ export function Footer() {
                   {siteConfig.email}
                 </a>
               </div>
+              {siteConfig.socials.github && (
+                <div className="border-b border-white/10 py-2.5">
+                  <span className="type-meta block text-white/55">GitHub</span>
+                  <a
+                    href={siteConfig.socials.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1.5 inline-flex items-center gap-1.5 text-sm text-white/75 transition-colors hover:text-blue-bright"
+                  >
+                    <span>Freirennly</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+              )}
+              {siteConfig.socials.linkedin && (
+                <div className="border-b border-white/10 py-2.5">
+                  <span className="type-meta block text-white/55">LinkedIn</span>
+                  <a
+                    href={siteConfig.socials.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1.5 inline-flex items-center gap-1.5 text-sm text-white/75 transition-colors hover:text-blue-bright"
+                  >
+                    <span>mfahryali</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+              )}
               {siteConfig.socials.instagram && (
                 <div className="border-b border-white/10 py-2.5">
                   <span className="type-meta block text-white/55">Instagram</span>

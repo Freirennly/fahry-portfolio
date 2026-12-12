@@ -45,13 +45,13 @@ print("  Contoh URL di sitemap.xml:")
 urls = re.findall(r"<loc>(.*?)</loc>", sitemap)
 for u in urls:
     print(f"    - {u}")
-assert all("https://freirennly.github.io/fahry-portfolio" in u for u in urls), "URL sitemap salah!"
+assert all(u.startswith("https://fahry.me/fahry-portfolio") for u in urls), "URL sitemap salah!"
 
 # 4. Periksa robots.txt
 with open(os.path.join(out_dir, "robots.txt"), "r", encoding="utf-8") as f:
     robots = f.read()
 print(f"  Isi robots.txt:\n    {robots.strip().replace(chr(10), chr(10) + '    ')}")
-assert "https://freirennly.github.io/fahry-portfolio/sitemap.xml" in robots, "Robots.txt sitemap URL salah!"
+assert "https://fahry.me/fahry-portfolio/sitemap.xml" in robots, "Robots.txt sitemap URL salah!"
 
 # 5. Periksa detail studi kasus
 for slug in ["kalanata", "kinarya", "pkkmb-fkip-uns-2025"]:
