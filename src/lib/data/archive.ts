@@ -46,6 +46,17 @@ export const archiveData: ArchiveItem[] = [
     },
   },
   {
+    id: "neo-kebuli",
+    title: "Neo Kebuli",
+    year: "2026",
+    category: "TECH",
+    role: "Developer",
+    description: "Portal pencarian kode KBLI 2025 untuk BPS Jawa Tengah: pencarian kode, pengajuan, dan pelacakan status. Dibangun dengan Laravel.",
+    links: {
+      live: "https://kebuli.kalanata.my.id",
+    },
+  },
+  {
     id: "gamelab-2021",
     title: "Gamelab",
     year: "2021",

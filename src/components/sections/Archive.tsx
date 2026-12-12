@@ -241,6 +241,15 @@ export function Archive() {
                       >
                         Repo ↗
                       </a>
+                    ) : item.links?.live ? (
+                      <a
+                        href={item.links.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="type-meta text-muted transition-colors hover:text-ink"
+                      >
+                        Situs ↗
+                      </a>
                     ) : (
                       <AsteriskMark
                         size={13}

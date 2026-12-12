@@ -73,8 +73,8 @@ export const journeyMilestones: TimelineMilestone[] = [
     title: "Praktik Industri Mosyen, WebGIS Desa & Tooling Agen AI",
     role: "Frontend Developer · Enuma Technology | Full-Stack Developer & R&D Experimenter",
     description:
-      "Menjalani Praktik Industri di Enuma Technology (19 Januari–27 Februari 2026) dan mengerjakan frontend Mosyen, aplikasi web visualisasi motion capture berbasis sensor inersial. Di luar itu, membangun KINARYA (WebGIS desa dengan Laravel dan Leaflet) serta merancang tooling agen AI otonom di bawah KALANATA.",
-    highlights: ["Praktik Industri Mosyen · nilai 89 (A)", "WebGIS Desa KINARYA", "Orkestrasi agen AI KALANATA"],
+      "Menjalani Praktik Industri di Enuma Technology (19 Januari–27 Februari 2026) dan mengerjakan frontend Mosyen, aplikasi web visualisasi motion capture berbasis sensor inersial. Membangun Neo Kebuli, portal pencarian kode KBLI 2025 untuk BPS Jawa Tengah. Di luar itu, membangun KINARYA (WebGIS desa dengan Laravel dan Leaflet) serta merancang tooling agen AI otonom di bawah KALANATA.",
+    highlights: ["Praktik Industri Mosyen · nilai 89 (A)", "Portal KBLI 2025 Neo Kebuli", "WebGIS Desa KINARYA", "Orkestrasi agen AI KALANATA"],
     imageFragment: "/images/projects/mosyen/thumb.svg",
     featuredSlug: "mosyen",
   },
