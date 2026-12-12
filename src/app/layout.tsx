@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | Muhammad Fahry Ali",
   },
   description:
-    "Arsip personal Muhammad Fahry Ali: produksi media kreatif, kepemimpinan organisasi, sistem web, WebGIS desa, otomasi, dan infrastruktur agen AI.",
+    "Arsip personal Muhammad Fahry Ali: produksi media kreatif, kepemimpinan organisasi, sistem web, visualisasi motion capture (Mosyen), WebGIS desa, dan infrastruktur agen AI.",
   authors: [{ name: "Muhammad Fahry Ali" }],
   creator: "Muhammad Fahry Ali",
   publisher: "Muhammad Fahry Ali",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "Muhammad Fahry Ali · Portofolio",
     title: "Muhammad Fahry Ali · Portofolio",
     description:
-      "Arsip personal Muhammad Fahry Ali: media kreatif, organisasi, kepemimpinan, WebGIS, otomasi Python, dan agen AI.",
+      "Arsip personal Muhammad Fahry Ali: media kreatif, organisasi, kepemimpinan, motion capture web (Mosyen), WebGIS, dan agen AI.",
     images: [
       {
         url: "/images/projects/pkkmb-fkip-uns-2025/teaser.webp",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Muhammad Fahry Ali · Portofolio",
     description:
-      "Arsip personal Muhammad Fahry Ali: media kreatif, organisasi, kepemimpinan, WebGIS, otomasi Python, dan agen AI.",
+      "Arsip personal Muhammad Fahry Ali: media kreatif, organisasi, kepemimpinan, motion capture web (Mosyen), WebGIS, dan agen AI.",
     images: ["/images/projects/pkkmb-fkip-uns-2025/teaser.webp"],
   },
   // Icons resolve via file conventions in src/app (favicon.ico, icon.png,
