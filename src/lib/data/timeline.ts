@@ -68,14 +68,14 @@ export const journeyMilestones: TimelineMilestone[] = [
   },
   {
     year: "2026",
-    theme: "Sistem / Otomasi / AI",
-    discipline: "AI",
-    title: "WebGIS Desa & Tooling Agen AI",
-    role: "Full-Stack Developer & R&D Experimenter",
+    theme: "Sistem / Web 3D / AI",
+    discipline: "TECH",
+    title: "Praktik Industri Mosyen, WebGIS Desa & Tooling Agen AI",
+    role: "Frontend Developer · Enuma Technology | Full-Stack Developer & R&D Experimenter",
     description:
-      "Membangun KINARYA (WebGIS desa dengan Laravel dan Leaflet) serta merancang tooling agen AI otonom di bawah KALANATA.",
-    highlights: ["Orkestrasi agen AI KALANATA", "WebGIS Desa KINARYA", "Tooling developer & otomasi"],
-    imageFragment: "/images/projects/kalanata/thumb.svg",
-    featuredSlug: "kalanata",
+      "Menjalani Praktik Industri di Enuma Technology (19 Januari–27 Februari 2026) dan mengerjakan frontend Mosyen, aplikasi web visualisasi motion capture berbasis sensor inersial. Di luar itu, membangun KINARYA (WebGIS desa dengan Laravel dan Leaflet) serta merancang tooling agen AI otonom di bawah KALANATA.",
+    highlights: ["Praktik Industri Mosyen · nilai 89 (A)", "WebGIS Desa KINARYA", "Orkestrasi agen AI KALANATA"],
+    imageFragment: "/images/projects/mosyen/thumb.svg",
+    featuredSlug: "mosyen",
   },
 ];

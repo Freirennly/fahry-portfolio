@@ -179,6 +179,41 @@ export default async function ProjectPage({ params }: PageProps) {
             <p className="max-w-3xl pt-2 text-lg leading-relaxed text-white/80 md:text-2xl">
               {project.tagline}
             </p>
+
+            {(project.links.live || project.links.github || project.links.demo) && (
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 type-meta">
+                {project.links.live && (
+                  <a
+                    href={project.links.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-bright transition-colors hover:text-white"
+                  >
+                    Situs live ↗
+                  </a>
+                )}
+                {project.links.demo && (
+                  <a
+                    href={project.links.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-bright transition-colors hover:text-white"
+                  >
+                    Demo ↗
+                  </a>
+                )}
+                {project.links.github && (
+                  <a
+                    href={project.links.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-bright transition-colors hover:text-white"
+                  >
+                    Repo GitHub ↗
+                  </a>
+                )}
+              </div>
+            )}
           </div>
         </Container>
       </Section>

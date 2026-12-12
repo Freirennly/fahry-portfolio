@@ -32,6 +32,20 @@ export const archiveData: ArchiveItem[] = [
     thumbnail: "/images/projects/kinarya/thumb.svg",
   },
   {
+    id: "mosyen",
+    title: "Mosyen",
+    year: "2026",
+    category: "TECH",
+    role: "Frontend Developer · Praktik Industri",
+    description: "Visualisasi motion capture berbasis sensor inersial (ESP32) di browser dengan Next.js dan React Three Fiber. Praktik Industri di Enuma Technology.",
+    featuredProjectSlug: "mosyen",
+    thumbnail: "/images/projects/mosyen/thumb.svg",
+    links: {
+      live: "https://mosyen.kalanata.my.id",
+      github: "https://github.com/Freirennly/mosyen-frontend",
+    },
+  },
+  {
     id: "gamelab-2021",
     title: "Gamelab",
     year: "2021",
