@@ -1,17 +1,16 @@
 import { SiteConfig } from "./types";
 
 /**
- * PROVISIONAL SITE URL CONFIGURATION
- * CAUTION: "https://fahryali.com" is an unconfirmed provisional placeholder domain.
- * The user has not explicitly confirmed their production domain.
- * Set the real origin via the NEXT_PUBLIC_SITE_URL environment variable.
+ * PRODUCTION SITE URL
+ * Canonical origin + basePath: https://fahry.me/fahry-portfolio
+ * (custom domain fahry.me on GitHub Pages, basePath /fahry-portfolio).
+ * Override via the NEXT_PUBLIC_SITE_URL environment variable if needed.
  *
  * A trailing slash is trimmed so route concatenation (e.g. `${url}/work/x`)
  * and sitemap/canonical URLs never produce a double slash.
  */
 const RAW_SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  "https://freirennly.github.io/fahry-portfolio";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://fahry.me/fahry-portfolio";
 
 export const PROVISIONAL_SITE_URL = RAW_SITE_URL.replace(/\/+$/, "");
 
