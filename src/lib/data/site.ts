@@ -24,6 +24,8 @@ export const siteConfig: SiteConfig = {
   phone: "+62 85171590464",
   location: "Solo, Indonesia",
   socials: {
+    github: "https://github.com/Freirennly",
+    linkedin: "https://linkedin.com/in/mfahryali",
     instagram: "https://instagram.com/fahrylsny",
   },
 };

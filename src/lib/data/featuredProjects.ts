@@ -32,7 +32,10 @@ export const featuredProjects: FeaturedProject[] = [
     tagline: "Smart Village GIS untuk digitalisasi desa, pemetaan UMKM, dan sistem informasi.",
     thumbnail: "/images/projects/kinarya/thumb.svg",
     images: [],
-    links: {},
+    links: {
+      live: "https://kinaryakaranganyar.id",
+      github: "https://github.com/Freirennly/kinary",
+    },
     featured: true,
     what: "Platform WebGIS untuk administrasi desa di Karanganyar, memungkinkan pemetaan digital UMKM, aset desa, dan fasilitas publik lewat antarmuka yang mudah dipakai oleh perangkat desa.",
     why: "Desa-desa di Karanganyar belum punya sistem digital untuk pengelolaan aset dan visibilitas UMKM. Proyek ini bertujuan memodernisasi administrasi desa dan mendukung pengembangan ekonomi lokal melalui data geografis.",
